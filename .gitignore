@@ -369,3 +369,8 @@ FodyWeavers.xsd
 /WebApplication2/DTO/Courses/UpdateCourseRequest.cs
 /WebApplication2/DTO/Courses/UpdateCourseResponse.cs
 /WebApplication2/Controllers/CoursesController.cs
+
+# SQLite database files
+/WebApplication2/*.db
+/WebApplication2/*.db-shm
+/WebApplication2/*.db-wal
